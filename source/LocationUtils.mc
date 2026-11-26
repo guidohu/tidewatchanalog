@@ -80,5 +80,36 @@ module LocationUtils {
     function getAsFloat(val as Toybox.Application.Properties.ValueType) as Float {
         return LocationUtilsBG.getAsFloat(val);
     }
+
+    /**
+     * Strips characters the dial's location fonts cannot draw from a spot name.
+     * The default AssistantSmall face has no glyphs for '(', ')' or '/', so a name
+     * like "Zurich (Kreis 1) / Rathaus" would render with placeholder boxes. Those
+     * characters are dropped and the resulting runs of spaces collapsed, giving
+     * "Zurich Kreis 1 Rathaus".
+     * @param name The spot name as stored from the geocoding response.
+     * @return The name without the unsupported characters, trimmed.
+     */
+    function sanitizeSpotName(name as String) as String {
+        var chars = name.toCharArray();
+        var out = "";
+        var pendingSpace = false;
+        for (var i = 0; i < chars.size(); i++) {
+            var c = chars[i];
+            if (c == '(' || c == ')' || c == '/') {
+                continue;
+            }
+            if (c == ' ') {
+                pendingSpace = true;
+                continue;
+            }
+            if (pendingSpace && out.length() > 0) {
+                out += " ";
+            }
+            pendingSpace = false;
+            out += c.toString();
+        }
+        return out;
+    }
 }
 

@@ -1,3 +1,4 @@
+import Toybox.Lang;
 import Toybox.Test;
 
 (:test)
@@ -34,6 +35,16 @@ module LocationUtilsTest {
         Test.assertEqual(LocationUtilsBG.isValidLongitude(200.0), false);
         Test.assertEqual(LocationUtilsBG.isValidLongitude(-200.0), false);
 
+        return true;
+    }
+
+    (:test)
+    function testSanitizeSpotName(logger as Test.Logger) as Boolean {
+        Test.assertEqual(LocationUtils.sanitizeSpotName("Zurich (Kreis 1) / Rathaus"), "Zurich Kreis 1 Rathaus");
+        Test.assertEqual(LocationUtils.sanitizeSpotName("Zurich, Kreis 1, City"), "Zurich, Kreis 1, City");
+        Test.assertEqual(LocationUtils.sanitizeSpotName("(Lucerne)/"), "Lucerne");
+        Test.assertEqual(LocationUtils.sanitizeSpotName("Basel"), "Basel");
+        Test.assertEqual(LocationUtils.sanitizeSpotName(""), "");
         return true;
     }
 }

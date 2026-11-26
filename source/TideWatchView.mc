@@ -481,7 +481,8 @@ class TideWatchView extends WatchUi.WatchFace {
             mcWaveData = AppStorage.getWaveData();
             mcTideUnitApi = AppStorage.getTideUnitApi();
             mcSwellUnitApi = AppStorage.getSwellUnitApi();
-            mcSpotName = AppStorage.getSpotName();
+            var spotName = AppStorage.getSpotName();
+            mcSpotName = (spotName != null) ? LocationUtils.sanitizeSpotName(spotName) : null;
             mSyncError = AppStorage.getSyncError();
             mErrorAt = AppStorage.getErrorAt();
             mWeatherError = AppStorage.getWeatherError();
