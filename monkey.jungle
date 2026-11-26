@@ -40,13 +40,18 @@ venu3.resourcePath = $(venu3.resourcePath);resources/icons/70x70
 venu3s.resourcePath = $(venu3s.resourcePath);resources/icons/70x70
 
 # 65x65
+approachs7247mm.resourcePath = $(approachs7247mm.resourcePath);resources/icons/65x65
 d2mach2.resourcePath = $(d2mach2.resourcePath);resources/icons/65x65
 d2mach2pro.resourcePath = $(d2mach2pro.resourcePath);resources/icons/65x65
 fenix847mm.resourcePath = $(fenix847mm.resourcePath);resources/icons/65x65
 fenix8pro47mm.resourcePath = $(fenix8pro47mm.resourcePath);resources/icons/65x65
+fenix947mm.resourcePath = $(fenix947mm.resourcePath);resources/icons/65x65
+fenix9pro47mm.resourcePath = $(fenix9pro47mm.resourcePath);resources/icons/65x65
+fenix9pro51mm.resourcePath = $(fenix9pro51mm.resourcePath);resources/icons/65x65
 fr57047mm.resourcePath = $(fr57047mm.resourcePath);resources/icons/65x65
 fr965.resourcePath = $(fr965.resourcePath);resources/icons/65x65
 fr970.resourcePath = $(fr970.resourcePath);resources/icons/65x65
+marq3.resourcePath = $(marq3.resourcePath);resources/icons/65x65
 venu445mm.resourcePath = $(venu445mm.resourcePath);resources/icons/65x65
 venux1.resourcePath = $(venux1.resourcePath);resources/icons/65x65
 
@@ -56,6 +61,7 @@ descentmk2.resourcePath = $(descentmk2.resourcePath);resources/icons/40x40;resou
 descentmk2s.resourcePath = $(descentmk2s.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/240x240
 enduro.resourcePath = $(enduro.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/280x280
 enduro3.resourcePath = $(enduro3.resourcePath);resources/icons/40x40;resources/model/280x280
+enduro4.resourcePath = $(enduro4.resourcePath);resources/icons/40x40;resources/model/280x280
 fenix5plus.resourcePath = $(fenix5plus.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/240x240
 fenix5splus.resourcePath = $(fenix5splus.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/240x240
 fenix5xplus.resourcePath = $(fenix5xplus.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/240x240
@@ -74,6 +80,8 @@ fenix7xpro.resourcePath = $(fenix7xpro.resourcePath);resources/icons/40x40;resou
 fenix7xpronowifi.resourcePath = $(fenix7xpronowifi.resourcePath);resources/icons/40x40;resources/model/280x280
 fenix8solar47mm.resourcePath = $(fenix8solar47mm.resourcePath);resources/icons/40x40;resources/model/260x260
 fenix8solar51mm.resourcePath = $(fenix8solar51mm.resourcePath);resources/icons/40x40;resources/model/280x280
+fenix9prosolar47mm.resourcePath = $(fenix9prosolar47mm.resourcePath);resources/icons/40x40;resources/model/260x260
+fenix9prosolar51mm.resourcePath = $(fenix9prosolar51mm.resourcePath);resources/icons/40x40;resources/model/280x280
 fr245.resourcePath = $(fr245.resourcePath);resources/icons/40x40;resources/low-memory;resources/model/240x240
 fr245m.resourcePath = $(fr245m.resourcePath);resources/icons/40x40;resources/model/240x240
 fr255.resourcePath = $(fr255.resourcePath);resources/icons/40x40;resources/model/260x260
