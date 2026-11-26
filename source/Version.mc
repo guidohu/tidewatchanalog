@@ -2,7 +2,7 @@ import Toybox.Lang;
 
 (:background)
 module VersionBG {
-    const STRING = "1.1.1";
+    const STRING = "1.1.2";
 }
 
 module Version {
